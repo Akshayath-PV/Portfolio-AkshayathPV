@@ -2,7 +2,7 @@
 
 A futuristic, highly animated, cinematic, and interactive personal developer portfolio built for **AKSHAYATH P V** (B.Tech Artificial Intelligence & Data Science, 4th Year Student).
 
-Live Portfolio: [https://github.com/Akshayath-PV/Portfolio-AkshayathPV](https://github.com/Akshayath-PV/Portfolio-AkshayathPV)
+Live Portfolio: [ https://akshayath-pv.github.io/Portfolio-AkshayathPV/](Portfolio-AkshayathPV)
 
 ---
 

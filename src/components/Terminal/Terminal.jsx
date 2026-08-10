@@ -23,7 +23,10 @@ const COMMANDS = [
   {
     cmd: "projects --featured",
     output: [
-      "[01] AI Phishing Detection System",
+      "[01] Portfolio Website",
+      "[02] AI Phishing Detection System",
+      "[03] Smart Agriculture AI",
+      "[04] TypeSpeed Testing Application",
     ],
   },
   {
