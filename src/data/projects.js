@@ -1,0 +1,26 @@
+export const projects = [
+  {
+    id: "01",
+    slug: "phishing-detection",
+    title: "AI Phishing Detection System",
+    shortDesc: "Real-time ML-powered URL analysis to identify malicious and suspicious websites.",
+    problem: "Phishing attacks are among the most common and damaging cybersecurity threats. Users often cannot distinguish legitimate URLs from malicious ones, leading to credential theft and data breaches.",
+    approach: "Built a machine learning pipeline that extracts structural, lexical, and domain features from URLs. Trained a classifier on labeled phishing datasets and wrapped it in a Flask web application for real-time analysis.",
+    implementation: "The system parses URLs to extract features such as URL length, presence of suspicious keywords, number of dots/hyphens, HTTPS status, and domain age. These features are fed into an ML classifier that returns a risk score and classification label.",
+    result: "A functional web application that analyzes URLs in real time, displays a risk score, and classifies URLs as Safe, Suspicious, or Malicious — providing instant actionable feedback.",
+    technologies: ["Python", "Machine Learning", "Flask", "HTML", "CSS", "JavaScript"],
+    features: [
+      "URL structure & lexical feature extraction",
+      "ML-based risk classification",
+      "Real-time detection interface",
+      "Risk score visualization",
+      "User-friendly web UI",
+    ],
+    github: "https://github.com/Akshayath-PV/portfolio",
+    demo: null,
+    theme: "cyber",
+    gradient: "from-cyan-500/20 via-blue-600/10 to-violet-600/20",
+    accent: "#22d3ee",
+    visual: "phishing",
+  },
+];
