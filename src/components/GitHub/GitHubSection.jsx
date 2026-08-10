@@ -8,10 +8,34 @@ export default function GitHubSection() {
   const GH_URL = "https://github.com/Akshayath-PV";
 
   const repos = [
-    { name: "portfolio", desc: "Personal portfolio website — AI & Data Science Engineer", lang: "JavaScript", color: "#f7df1e" },
-    { name: "ai-phishing-detection", desc: "Real-time URL phishing detection using machine learning", lang: "Python", color: "#3b82f6" },
-    { name: "sign-language-translator", desc: "CNN + LSTM based real-time sign language recognition", lang: "Python", color: "#3b82f6" },
-    { name: "ai-media-forensics", desc: "AI-powered image & video authenticity analysis", lang: "Python", color: "#3b82f6" },
+    {
+      name: "Portfolio-AkshayathPV",
+      desc: "Personal portfolio website — AI & Data Science Engineer",
+      lang: "JavaScript",
+      color: "#f7df1e",
+      url: "https://akshayath-pv.github.io/Portfolio-AkshayathPV/",
+    },
+    {
+      name: "ai-phishing-detection",
+      desc: "Real-time URL phishing detection system using machine learning",
+      lang: "Python",
+      color: "#3b82f6",
+      url: "https://aiphishguard.onrender.com/",
+    },
+    {
+      name: "smart-agriculture",
+      desc: "AI-powered smart agriculture application providing crop recommendations",
+      lang: "Python",
+      color: "#3b82f6",
+      url: "https://github.com/Akshayath-PV/smart-agriculture",
+    },
+    {
+      name: "TypeSpeed",
+      desc: "Typing speed testing application measuring speed and accuracy",
+      lang: "JavaScript",
+      color: "#f7df1e",
+      url: "https://github.com/Akshayath-PV/TypeSpeed",
+    },
   ];
 
   return (
@@ -69,7 +93,7 @@ export default function GitHubSection() {
           {repos.map((repo, i) => (
             <motion.a
               key={repo.name}
-              href={`${GH_URL}/${repo.name}`}
+              href={repo.url}
               target="_blank"
               rel="noopener noreferrer"
               initial={{ opacity: 0, y: 20 }}
